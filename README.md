@@ -249,20 +249,15 @@ Dashboard Visualization
 
 ## 🔹 Terminal Outputs
 
-### Resume Extraction & Cleaning
-![Terminal Output 1](images/termina1_output1.png)
+![Terminal Output 1](images/terminal_output1.png)
 
-### Skill Extraction
-![Terminal Output 2](images/termina1_output2.png)
+![Terminal Output 2](images/terminal_output2.png)
 
-### Resume Matching Results
-![Terminal Output 3](images/termina1_output3.png)
+![Terminal Output 3](images/terminal_output3.png)
 
-### Ranking Output
-![Terminal Output 4](images/termina1_output4.png)
+![Terminal Output 4](images/terminal_output4.png)
 
-### CSV Report Generation
-![Terminal Output 5](images/termina1_output5.png)
+![Terminal Output 5](images/terminal_output5.png)
 
 ---
 
