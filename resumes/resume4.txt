@@ -1,0 +1,16 @@
+Emily Davis
+
+Skills:
+Python
+SQL
+Power BI
+Pandas
+NumPy
+Data Cleaning
+Machine Learning
+
+Experience:
+4 years Data Analyst
+
+Education:
+M.Tech Data Science

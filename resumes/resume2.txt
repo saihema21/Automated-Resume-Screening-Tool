@@ -1,0 +1,14 @@
+Jane Smith
+
+Skills:
+Python
+Excel
+Communication
+Data Visualization
+Tableau
+
+Experience:
+1 year internship in analytics
+
+Education:
+B.Sc Statistics

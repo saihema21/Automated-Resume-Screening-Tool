@@ -1,0 +1,8 @@
+Resume_Name,Cleaned_Text,Skills,Score,Decision
+resume4.txt,emily davis skills python sql power bi pandas numpy data cleaning machine learning experience 4 years data analyst education m tech data science,"python, sql, power bi, pandas, numpy, machine learning, data cleaning",50.92,Shortlisted
+resume 1.pdf,john doe skills python sql excel power bi pandas numpy machine learning experience 2 years as data analyst education b tech in computer science,"python, sql, excel, power bi, pandas, numpy, machine learning",43.88,Rejected
+resume1.docx,john doe skills python sql excel power bi pandas numpy machine learning experience 2 years as data analyst education b tech in computer science,"python, sql, excel, power bi, pandas, numpy, machine learning",43.88,Rejected
+resume1.txt,john doe skills python sql excel power bi pandas numpy machine learning experience 2 years as data analyst education b tech in computer science,"python, sql, excel, power bi, pandas, numpy, machine learning",43.88,Rejected
+resume2.txt,jane smith skills python excel communication data visualization tableau experience 1 year internship in analytics education b sc statistics,"python, excel, data visualization, tableau, statistics, communication",23.02,Rejected
+resume5.txt,chris brown skills excel communication problem solving statistics experience fresher education b com,"excel, statistics, communication, problem solving",7.36,Rejected
+resume3.txt,michael johnson skills java spring boot mysql aws experience 3 years java developer education b tech it,sql,1.37,Rejected
